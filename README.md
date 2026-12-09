@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cover.png" alt="B-Tree cover" width="100%" />
+<img src="assets/B-Tree-cover-rounded.png" alt="B-Tree cover" width="100%" />
 
 # B-Tree
 
